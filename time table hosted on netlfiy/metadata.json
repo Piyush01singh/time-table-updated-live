@@ -1,0 +1,5 @@
+{
+  "name": "Time Table",
+  "description": "A modern, aesthetic timetable viewer with real-time class highlighting and multi-user support.",
+  "requestFramePermissions": []
+}
